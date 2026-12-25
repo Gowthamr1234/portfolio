@@ -917,4 +917,18 @@ a {
         grid-template-columns: 1fr;
     }
 }
+.profile-card {
+    transition: opacity 0.6s ease,
+                transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.profile-card.reveal-hidden {
+    opacity: 0;
+}
+
+.profile-card.is-visible {
+    opacity: 1;
+}
 
