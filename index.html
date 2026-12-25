@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gowtham R | HackSprint 3.0 Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --border: rgba(148, 163, 184, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #06121f;
+      border-color: transparent;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .grid section.card {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    p + p {
+      margin-top: 0.75rem;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .chip {
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 999px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    li + li {
+      margin-top: 0.45rem;
+    }
+
+    .item-title {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Gowtham R</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#focus">Focus</a>
+        <a href="#role">HackSprint Role</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">HackSprint 3.0 • First Hackathon</div>
+        <h1>Gowtham R</h1>
+        <p class="subtitle">
+          1st-Year B.Tech Information Technology Student at Government College of Technology, Coimbatore
+          • Aspiring Cybersecurity Engineer
+        </p>
+        <div class="links">
+          <a class="btn primary" href="#contact">Connect</a>
+          <a class="btn" href="https://www.linkedin.com/in/gowtham-ramesh-102a30407?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/Gowthamr1234" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p>
+          I am a first-year B.Tech Information Technology undergraduate (2026–2030 batch) at
+          Government College of Technology (GCT), Coimbatore, building a foundation in programming,
+          Linux workflows, and cybersecurity.
+        </p>
+        <p class="muted">
+          HackSprint 3.0 is my first hackathon. Rather than claiming prior shipped products, I bring
+          structured problem framing, fast learning, clear documentation, and security-aware thinking.
+        </p>
+      </section>
+
+      <div class="grid">
+        <section id="skills" class="card">
+          <h2>Technical Stack</h2>
+          <div class="chips">
+            <span class="chip">C</span>
+            <span class="chip">C++ (Basics)</span>
+            <span class="chip">Python (OOP Basics)</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript (Basics)</span>
+            <span class="chip">Ubuntu Linux</span>
+            <span class="chip">Git &amp; GitHub</span>
+          </div>
+        </section>
+
+        <section id="focus" class="card">
+          <h2>Current Learning &amp; Prototypes</h2>
+          <ul>
+            <li><span class="item-title">Cybersecurity Fundamentals:</span> Practicing CLI navigation, permissions, and defensive concepts.</li>
+            <li><span class="item-title">Early Concept Work:</span> Collaborating with peers on hackathon ideation and structured blueprints.</li>
+            <li><span class="item-title">Academic Track:</span> Core computing, math, and communication coursework at GCT.</li>
+          </ul>
+        </section>
+      </div>
+
+      <section id="role" class="card">
+        <h2>How I Contribute at HackSprint 3.0</h2>
+        <ul>
+          <li><span class="item-title">Problem &amp; Threat Framing:</span> Breaking down prompts, edge cases, input validation, and basic security risks.</li>
+          <li><span class="item-title">Frontend &amp; Scripting:</span> Building clean HTML/CSS interfaces and helper scripts in Python or C.</li>
+          <li><span class="item-title">Documentation &amp; Demo Prep:</span> Writing clear READMEs, architecture notes, and pitch outlines.</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact &amp; Profiles</h2>
+        <ul style="margin-top: 0.75rem;">
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/gowtham-ramesh-102a30407?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">linkedin.com/in/gowtham-ramesh-102a30407</a></li>
+          <li>GitHub: <a href="https://github.com/Gowthamr1234" target="_blank" rel="noopener noreferrer">github.com/Gowthamr1234</a></li>
+          <li>Email: <a href="mailto:gowthamramesh573@gmail.com">gowthamramesh573@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      Gowtham R • B.Tech IT (GCT Coimbatore) • HackSprint 3.0 Portfolio
+    </footer>
+  </div>
+</body>
+</html>
+
