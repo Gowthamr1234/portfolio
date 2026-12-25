@@ -111,3 +111,40 @@ const yearElement = document.getElementById("year");
 
 yearElement.textContent = new Date().getFullYear();
 
+// CODING PROFILE ANIMATION
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const profileCards =
+        document.querySelectorAll(".profile-card");
+
+    if (!("IntersectionObserver" in window)) {
+        return;
+    }
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    entry.target.classList.remove("reveal-hidden");
+
+                    observer.unobserve(entry.target);
+                }
+
+            });
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+    profileCards.forEach((card) => {
+        card.classList.add("reveal-hidden");
+        observer.observe(card);
+    });
+
+});
+
+
