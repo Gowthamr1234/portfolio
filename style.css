@@ -792,3 +792,129 @@ a {
     }
 
 }
+
+/* CODING PROFILES SECTION */
+
+.coding-profiles {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    opacity: 0.75;
+    margin-bottom: 40px;
+}
+
+.profile-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.profile-card {
+    padding: 30px 22px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(12px);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px rgba(120, 80, 255, 0.2);
+}
+
+.profile-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.leetcode-icon {
+    background: linear-gradient(135deg, #f89b29, #f5c451);
+    color: #171717;
+}
+
+.gfg-icon {
+    background: linear-gradient(135deg, #16a34a, #86efac);
+    color: #062e16;
+}
+
+.profile-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.profile-username {
+    color: #a78bfa;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.profile-description {
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+.profile-btn {
+    display: inline-block;
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(135deg, #6366f1, #9333ea);
+
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: transform 0.3s ease,
+                opacity 0.3s ease;
+}
+
+.profile-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .coding-profiles {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .profile-container {
+        grid-template-columns: 1fr;
+    }
+}
+
