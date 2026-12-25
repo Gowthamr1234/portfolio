@@ -48,11 +48,11 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 const typingElement = document.getElementById("typing");
 
 const roles = [
-    "IT Student",
-    "Programmer",
-    "Tech Enthusiast",
-    "Web Developer",
-    "Cybersecurity Learner"
+    "an IT Student",
+    "a Programmer",
+    "a Tech Enthusiast",
+    "a Web Developer",
+    "a Cybersecurity Learner"
 ];
 
 let roleIndex = 0;
